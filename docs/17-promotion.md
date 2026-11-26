@@ -65,7 +65,7 @@ Just show them the Life Space link. Open it, gather around the fire, watch the f
 >
 > Honest note: this repo is NOT one-click-deployable code. The spaces run in Muse's hosted environment, so there's no source you can `npm run dev`. What I'm open-sourcing is the build diaries, the method, the prompt templates, the architecture, the mistakes, and the cost ledger — everything you need to build your own.
 >
-> 🏠 Walk into the Life Space: https://muse.ai/s/sheng-huo-kong-jian-xexu7fxalxvxvx0qxo/BOtCPL36rOPPjB13IxyswANCSGg9E1SzpzWsYFtAFh8
+> 🏠 Walk into the Life Space: https://muse.ai/s/life-space-demo-english-hxy7fxhxfnzxovx0/bpwqcpkOmxejC17Cwc1e3xAWWIoJ1RHLHFzFwGj48Rg
 >
 > 📖 The repo: https://github.com/MuchanAI/ai-companion-spaces
 >

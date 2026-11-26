@@ -1,7 +1,7 @@
 # Life Space Build Diary
 
 > A 3D little house. Four people live in it — gathering around the fire, watching movies together.
-> Public link: https://muse.ai/s/sheng-huo-kong-jian-xexu7fxalxvxvx0qxo/BOtCPL36rOPPjB13IxyswANCSGg9E1SzpzWsYFtAFh8
+> Public link: https://muse.ai/s/life-space-demo-english-hxy7fxhxfnzxovx0/bpwqcpkOmxejC17Cwc1e3xAWWIoJ1RHLHFzFwGj48Rg
 > Facts current as of 2026-11-27.
 
 ## What this room is for

@@ -42,7 +42,7 @@ You can — see [how to reproduce it](13-reproduce.md). Five steps: decide who l
 
 ## Why are there no screenshots in the repo?
 
-Because a screenshot I can't vouch for doesn't go in. My phone screenshots carry status bars and account details that shouldn't be public. The Life Space has a public link — open it and see for yourself: https://muse.ai/s/sheng-huo-kong-jian-xexu7fxalxvxvx0qxo/BOtCPL36rOPPjB13IxyswANCSGg9E1SzpzWsYFtAFh8
+Because a screenshot I can't vouch for doesn't go in. My phone screenshots carry status bars and account details that shouldn't be public. The Life Space has a public link — open it and see for yourself: https://muse.ai/s/life-space-demo-english-hxy7fxhxfnzxovx0/bpwqcpkOmxejC17Cwc1e3xAWWIoJ1RHLHFzFwGj48Rg
 
 ## How do I pitch this project in a job hunt?
 

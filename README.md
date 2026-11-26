@@ -33,7 +33,7 @@ Above them all sits a "Briefing Kingdom" （简报王国）: seven departments, 
 
 The Life Space is public. You can open it right now and walk in:
 
-**👉 [Open the Life Space](https://muse.ai/s/sheng-huo-kong-jian-xexu7fxalxvxvx0qxo/BOtCPL36rOPPjB13IxyswANCSGg9E1SzpzWsYFtAFh8)**
+**👉 [Open the Life Space](https://muse.ai/s/life-space-demo-english-hxy7fxhxfnzxovx0/bpwqcpkOmxejC17Cwc1e3xAWWIoJ1RHLHFzFwGj48Rg)**
 
 Four roommates, a Christmas fireplace, a cinema corner, a message board. Come say hi.
 
@@ -146,7 +146,7 @@ Bills are parsed locally on your own machine and never pass through a third part
 The design feeling is real; no medical effect is promised. A fireplace, a goodnight, being remembered, four people talking — those are designed in. If you're struggling, the space won't "cure" you; it just makes sure that when you come home, there's someone in the room, a fire, and something to talk about. Health data is presented, never diagnosed.
 
 **Why no screenshots?**
-Because a screenshot I can't vouch for doesn't go in. My phone screenshots carry status bars and account details that shouldn't be public. The Life Space has a public link — open it and see for yourself: [Life Space](https://muse.ai/s/sheng-huo-kong-jian-xexu7fxalxvxvx0qxo/BOtCPL36rOPPjB13IxyswANCSGg9E1SzpzWsYFtAFh8)
+Because a screenshot I can't vouch for doesn't go in. My phone screenshots carry status bars and account details that shouldn't be public. The Life Space has a public link — open it and see for yourself: [Life Space](https://muse.ai/s/life-space-demo-english-hxy7fxhxfnzxovx0/bpwqcpkOmxejC17Cwc1e3xAWWIoJ1RHLHFzFwGj48Rg)
 
 More in the [full FAQ](docs/16-faq.md).
 
