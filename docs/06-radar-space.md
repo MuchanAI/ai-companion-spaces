@@ -2,8 +2,6 @@
 
 > When the crowd — especially the glamour creators — starts piling into an asset, that asset isn't far from the top.
 > Facts current as of 2026-11-27.
->
-> **📡 [Open the public demo](https://muse.ai/s/xiao-hong-shu-zhi-shu-fan-xiang-lei-da-jxy7fxhxfmdxtxbn/1qCNimJYgM08b3M_G1XIWBimpbxoJU7khuzrcMbLyMo)** — sample data, all scores synthetic.
 
 ## In one sentence
 

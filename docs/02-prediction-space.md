@@ -2,8 +2,6 @@
 
 > Bet first, seal it, score it when due — a cure for hindsight bias.
 > Facts current as of 2026-11-27.
->
-> **🔮 [Open the public demo](https://muse.ai/s/shi-jian-mang-he-yu-ce-kong-jian-gong-xsxf7fxhxfl5xxxqc/HfnRkPsfsHwjTFn9rHdcexbJSJUDNPTQ93yx-jb1uHw)** — sample data, all predictions fictional.
 
 ## What this space is for
 
