@@ -37,6 +37,11 @@ The Life Space is public. You can open it right now and walk in:
 
 Four roommates, a Christmas fireplace, a cinema corner, a message board. Come say hi.
 
+Two more public demos:
+
+- **🔮 [Open the Prediction Space demo](https://muse.ai/s/shi-jian-mang-he-yu-ce-kong-jian-gong-xsxf7fxhxfl5xxxqc/HfnRkPsfsHwjTFn9rHdcexbJSJUDNPTQ93yx-jb1uHw)** — time blind boxes: bet first, score when due (sample data).
+- **📡 [Open the Reverse Radar demo](https://muse.ai/s/xiao-hong-shu-zhi-shu-fan-xiang-lei-da-jxy7fxhxfmdxtxbn/1qCNimJYgM08b3M_G1XIWBimpbxoJU7khuzrcMbLyMo)** — the crowd-mania risk index (sample data).
+
 ## Table of Contents
 
 - [What is this?](#what-is-this)
